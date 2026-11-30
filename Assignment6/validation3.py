@@ -55,7 +55,7 @@ class TestPlateElement(unittest.TestCase):
                 F1 = test[0].getF1()
 
                 if not np.allclose(F1,test[1],rtol=1e-7,atol=1e-9):
-                    raise AssertionError('Incorrect force F1')
+                    raise AssertionError('Incorrect force F1. Address issues.')
 
     def test_F2(self):
         for test in self.tests:
