@@ -71,6 +71,6 @@ class TestPlateElement(unittest.TestCase):
                 F3 = test[0].getF3()
 
                 if not np.allclose(F3,test[3],rtol=1e-7,atol=1e-9):
-                    raise AssertionError('Incorrect force F3')
+                    raise AssertionError('Incorrect force F3. Address issues.')
 if __name__ == '__main__':
     unittest.main()
